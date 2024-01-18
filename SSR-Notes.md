@@ -16,7 +16,7 @@
 ## Store changes
 
 - **No longer globally accessible**
-
+- Accessed and set differently, needs to be initialized and can be initialized with default values
 - Wrapped in a `setContext`
   - set per page
   - initialized in layout if needed globally
