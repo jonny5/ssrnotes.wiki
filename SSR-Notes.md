@@ -2,16 +2,16 @@
 
 1. Initial page load split into page.svelte (route) and page.js (load)
 
-- see https://github.com/nisargbe/benable-ui/blob/master/src/server/profileLoad.js for example
+> - see https://github.com/nisargbe/benable-ui/blob/master/src/server/profileLoad.js for example
 
-- Partial loading of data for profile/group on page load, rest of data loads in onMount
+> - Partial loading of data for profile/group on page load, rest of data loads in onMount
 
-- Redirects can now be done before component load, use that in a few places (see `throw redirect`)
+> - Redirects can now be done before component load, use that in a few places (see `throw redirect`)
 
 2. Component render
 
-- All browser related code needs to be in either a `if (browser)` check or put in the onMount (generally preferred)
-- use the `return` of onMount instead of onDestroy so that onDestroy has access to onMount logic
+> - All browser related code needs to be in either a `if (browser)` check or put in the onMount (generally preferred)
+> - use the `return` of onMount instead of onDestroy so that onDestroy has access to onMount logic
 
 ## Store changes
 
